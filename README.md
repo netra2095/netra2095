@@ -1,29 +1,25 @@
+<div align="center">
 
+<img src="banner-terminal.svg" alt="Profile banner" width="100%">
 
-nate| Rajkumar Netrajit
+# Netrajit | Netrajit Rajkumar
 
-Building, experimenting, and learning.
+<sub>Building, experimenting, and learning in public.</sub>
 
-Computer Science  Student | Developer | Open Source Enthusiast
+Computer Science Student | Developer | Open Source Enthusiast
 
-About Me
-Exploring software engineering, cybersecurity, and AI.
-Building full-stack applications and practical developer tools.
-Interested in backend systems, networking, and automation.
+</div>
 
-Building consistently. Learning continuously
+---
 
-<!--
-**netra2095/netra2095** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- Exploring software engineering, cybersecurity, and AI.
+- Building full-stack applications and practical developer tools.
+- Interested in backend systems, networking, and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+
+*Building consistently. Learning continuously.*
+
+</div>
